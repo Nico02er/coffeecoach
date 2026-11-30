@@ -1,0 +1,9 @@
+plugins {
+    id 'com.android.application' version '8.10.0' apply false
+    id 'org.jetbrains.kotlin.android' version '1.9.24' apply false
+    // Chaquopy: bettet einen vollständigen Python-Interpreter + deine
+    // Pip-Pakete direkt in die APK ein. Prüfe auf https://chaquo.com/chaquopy/
+    // ob es inzwischen eine neuere Version gibt. 17.0.0 unterstützt AGP
+    // 7.3.x bis 9.2.x und Python 3.10+ (Standard: 3.10).
+    id 'com.chaquo.python' version '17.0.0' apply false
+}
